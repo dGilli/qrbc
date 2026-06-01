@@ -1,0 +1,16 @@
+#! /usr/bin/env bash
+
+set -euo pipefail
+
+path="${1:-}"
+
+if [[ -z "$path" ]]; then
+  echo "Usage: $0 path/to/vcard.vcf"
+  exit 1
+fi
+
+name="${path##*/}"; name="${name%.*}"
+
+npx github:asharahmed/qr-cli "https://qrbc.fly.dev/$name/$name.vcf" -o "$(dirname $path)/$name.png"
+
+

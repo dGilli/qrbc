@@ -1,0 +1,16 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:John Smith
+N:Smith;John;Michael;;
+ORG:Tech Solutions Inc.
+TITLE:Senior Software Engineer
+TEL;TYPE=CELL:+1-555-123-4567
+TEL;TYPE=WORK:+1-555-987-6543
+EMAIL;TYPE=WORK:john.smith@techsolutions.com
+EMAIL;TYPE=HOME:john.smith@example.com
+ADR;TYPE=WORK:;;123 Business Ave Suite 456;New York;NY;10001;USA
+ADR;TYPE=HOME:;;789 Residential St;Brooklyn;NY;11201;USA
+URL:https://www.linkedin.com/in/johnsmith
+BDAY:1990-05-15
+NOTE:Sample contact for testing vCard import functionality.
+END:VCARD

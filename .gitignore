@@ -1,0 +1,19 @@
+# secrets
+.env
+.env.*
+!.env.example
+secrets/
+
+# editor / OS junk
+*.swp
+*.swo
+*~
+.DS_Store
+
+# backups left around
+*.bak
+
+# ignore all except example contact
+public/*
+!public/john-smith
+
